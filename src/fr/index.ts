@@ -1,1 +1,1 @@
-export * from "./FrenchGrammar"
+export * from "./FrenchGrammar.js"

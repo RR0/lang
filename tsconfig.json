@@ -2,9 +2,9 @@
   "compilerOptions": {
     "declaration": true,
     "strict": true,
-    "module": "ES2020",
+    "module": "NodeNext",
     "target": "ES2018",
-    "moduleResolution": "node",
+    "moduleResolution": "nodenext",
     "lib": [
       "ES2020"
     ],

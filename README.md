@@ -18,11 +18,6 @@ npm install @rr0/lang
 
 This is an ES module, with its TypeScript declarations included.
 
-> **Known issue in 0.1.13**: Node cannot import the package directly (`ERR_MODULE_NOT_FOUND … dist/fr/FrenchGrammar`),
-> because of a missing file extension. It works when resolved by a bundler (Vite, for instance) or run with
-> [tsx](https://tsx.is). For the same reason, TypeScript does not find `grammar_fr` with
-> `"moduleResolution": "nodenext"`: use `"bundler"`.
-
 ## Usage
 
 ```ts
