@@ -23,9 +23,9 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "tsx": "4.19.1",
+    "tsx": "4.23.18",
     "typescript": "^5.6.3",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "dependencies": {
     "@rr0/common": "^1.1.4"
